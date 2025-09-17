@@ -1,0 +1,12 @@
+			<div class="navbar navbar-expand-lg navbar-light">
+				<span class="navbar-text">
+					&copy; <?php echo date("Y");?>. <a href="#">MPP SATYA DAHAYU KABUPATEN TEGAL</a>
+				</span>
+			</div>
+
+		</div>
+
+	</div>
+
+</body>
+</html>
